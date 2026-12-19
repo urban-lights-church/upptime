@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/urbanlights.church.ico",
     "slug": "website",
     "status": "down",
-    "uptime": "76.84%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptime": "76.83%",
+    "uptimeDay": "96.50%",
+    "uptimeWeek": "99.50%",
     "uptimeMonth": "72.51%",
-    "uptimeYear": "76.35%",
+    "uptimeYear": "76.34%",
     "time": 3624,
     "timeDay": 0,
     "timeWeek": 1215,
@@ -162,7 +162,8 @@
       "2026-09-15": 1440,
       "2026-09-14": 1440,
       "2026-09-13": 1440,
-      "2026-09-12": 276
+      "2026-09-12": 276,
+      "2026-12-19": 50
     }
   },
   {
