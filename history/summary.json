@@ -4,17 +4,17 @@
     "url": "https://urbanlights.church",
     "icon": "https://icons.duckduckgo.com/ip3/urbanlights.church.ico",
     "slug": "website",
-    "status": "down",
-    "uptime": "77.05%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.20%",
+    "status": "up",
+    "uptime": "76.98%",
+    "uptimeDay": "68.06%",
+    "uptimeWeek": "89.64%",
     "uptimeMonth": "88.23%",
-    "uptimeYear": "76.25%",
-    "time": 3587,
-    "timeDay": 0,
-    "timeWeek": 1228,
-    "timeMonth": 1225,
-    "timeYear": 3553,
+    "uptimeYear": "76.16%",
+    "time": 3581,
+    "timeDay": 1070,
+    "timeWeek": 1208,
+    "timeMonth": 1220,
+    "timeYear": 3546,
     "dailyMinutesDown": {
       "2025-12-25": 22,
       "2025-12-27": 16,
@@ -163,7 +163,8 @@
       "2026-09-13": 1440,
       "2026-09-12": 276,
       "2026-12-19": 261,
-      "2026-12-22": 324
+      "2026-12-22": 324,
+      "2026-12-24": 460
     }
   },
   {
@@ -180,7 +181,7 @@
     "time": 298,
     "timeDay": 0,
     "timeWeek": 491,
-    "timeMonth": 503,
+    "timeMonth": 501,
     "timeYear": 301,
     "dailyMinutesDown": {}
   },
